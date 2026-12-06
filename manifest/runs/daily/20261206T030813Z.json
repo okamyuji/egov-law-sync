@@ -1,0 +1,14 @@
+{
+  "kind": "daily",
+  "started_at": "2026-12-06T03:08:13Z",
+  "date_jst": "2026-12-06",
+  "from": "2026-12-05",
+  "to": "2026-12-05",
+  "applied": true,
+  "total_count": 9582,
+  "counts": {
+    "unexpected": 0
+  },
+  "bytes": 0,
+  "seconds": 13.169430046
+}
