@@ -1,0 +1,13 @@
+{
+  "kind": "weekly",
+  "started_at": "2026-12-06T03:53:19Z",
+  "date_jst": "2026-12-06",
+  "applied": true,
+  "total_count": 0,
+  "counts": {
+    "missing_in_zip": 15,
+    "zip_only": 1331
+  },
+  "bytes": 0,
+  "seconds": 18.993602801
+}
