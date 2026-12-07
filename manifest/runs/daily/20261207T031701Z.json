@@ -1,0 +1,38 @@
+{
+  "kind": "daily",
+  "started_at": "2026-12-07T03:17:01Z",
+  "date_jst": "2026-12-07",
+  "from": "2026-12-06",
+  "to": "2026-12-06",
+  "applied": true,
+  "total_count": 9582,
+  "counts": {
+    "reregistered": 2,
+    "switched": 1,
+    "text_ok": 3,
+    "unexpected": 3,
+    "xml_ok": 3
+  },
+  "changes": [
+    {
+      "LawID": "325M50080000018",
+      "Kind": "reregistered",
+      "OldRevision": "325M50080000018_20261102_508M60000008126",
+      "NewRevision": "325M50080000018_20261102_508M60000008126"
+    },
+    {
+      "LawID": "340CO0000000198",
+      "Kind": "switched",
+      "OldRevision": "340CO0000000198_20250401_506CO0000000172",
+      "NewRevision": "340CO0000000198_20261124_508CO0000000355"
+    },
+    {
+      "LawID": "413M60000008001",
+      "Kind": "reregistered",
+      "OldRevision": "413M60000008001_20261102_508M60000008118",
+      "NewRevision": "413M60000008001_20261102_508M60000008118"
+    }
+  ],
+  "bytes": 5343824,
+  "seconds": 17.706124445
+}
