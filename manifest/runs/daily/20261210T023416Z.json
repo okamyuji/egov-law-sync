@@ -1,0 +1,31 @@
+{
+  "kind": "daily",
+  "started_at": "2026-12-10T02:34:16Z",
+  "date_jst": "2026-12-10",
+  "from": "2026-12-09",
+  "to": "2026-12-09",
+  "applied": true,
+  "total_count": 9587,
+  "counts": {
+    "reregistered": 2,
+    "text_ok": 2,
+    "unexpected": 2,
+    "xml_ok": 2
+  },
+  "changes": [
+    {
+      "LawID": "329M50000040039",
+      "Kind": "reregistered",
+      "OldRevision": "329M50000040039_20260924_508M60000040059",
+      "NewRevision": "329M50000040039_20260924_508M60000040059"
+    },
+    {
+      "LawID": "333M50000040049",
+      "Kind": "reregistered",
+      "OldRevision": "333M50000040049_20260924_508M60000040059",
+      "NewRevision": "333M50000040049_20260924_508M60000040059"
+    }
+  ],
+  "bytes": 326807,
+  "seconds": 13.951661907
+}
