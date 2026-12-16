@@ -1,0 +1,82 @@
+{
+  "kind": "daily",
+  "started_at": "2026-12-16T09:45:47Z",
+  "date_jst": "2026-12-16",
+  "from": "2026-12-15",
+  "to": "2026-12-15",
+  "applied": true,
+  "total_count": 9591,
+  "counts": {
+    "added": 2,
+    "removed": 1,
+    "reregistered": 1,
+    "switched": 6,
+    "text_ok": 9,
+    "unexpected": 10,
+    "xml_ok": 9
+  },
+  "changes": [
+    {
+      "LawID": "324M50004000016",
+      "Kind": "switched",
+      "OldRevision": "324M50004000016_20250401_507M60000800002",
+      "NewRevision": "324M50004000016_20261203_508M60000800090"
+    },
+    {
+      "LawID": "346M50000100035",
+      "Kind": "reregistered",
+      "OldRevision": "346M50000100035_20260916_508M60001000025",
+      "NewRevision": "346M50000100035_20260916_508M60001000025"
+    },
+    {
+      "LawID": "352CO0000000220",
+      "Kind": "switched",
+      "OldRevision": "352CO0000000220_20261101_508CO0000000085",
+      "NewRevision": "352CO0000000220_20261203_508CO0000000366"
+    },
+    {
+      "LawID": "353M50000400077",
+      "Kind": "switched",
+      "OldRevision": "353M50000400077_20261201_508M60080000008",
+      "NewRevision": "353M50000400077_20261202_508M60080000009"
+    },
+    {
+      "LawID": "407M50000400077",
+      "Kind": "switched",
+      "OldRevision": "407M50000400077_20260401_507M60000400068",
+      "NewRevision": "407M50000400077_20261202_508M60000400086"
+    },
+    {
+      "LawID": "412M50000002122",
+      "Kind": "switched",
+      "OldRevision": "412M50000002122_20261201_508M60080000008",
+      "NewRevision": "412M50000002122_20261202_508M60080000009"
+    },
+    {
+      "LawID": "414AC0000000094",
+      "Kind": "switched",
+      "OldRevision": "414AC0000000094_20261209_508AC0000000092",
+      "NewRevision": "414AC0000000094_20261216_508AC0000000094"
+    },
+    {
+      "LawID": "508CO0000000362",
+      "Kind": "removed",
+      "OldRevision": "508CO0000000362_20261127_000000000000000",
+      "NewRevision": ""
+    },
+    {
+      "LawID": "508CO0000000364",
+      "Kind": "added",
+      "OldRevision": "",
+      "NewRevision": "508CO0000000364_20261202_000000000000000"
+    },
+    {
+      "LawID": "508CO0000000366",
+      "Kind": "added",
+      "OldRevision": "",
+      "NewRevision": "508CO0000000366_20261203_000000000000000"
+    }
+  ],
+  "bytes": 7070489,
+  "seconds": 23.71231783
+}
