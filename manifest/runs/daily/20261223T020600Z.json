@@ -1,0 +1,74 @@
+{
+  "kind": "daily",
+  "started_at": "2026-12-23T02:06:00Z",
+  "date_jst": "2026-12-23",
+  "from": "2026-12-22",
+  "to": "2026-12-22",
+  "applied": true,
+  "total_count": 9593,
+  "counts": {
+    "reregistered": 7,
+    "switched": 2,
+    "text_ok": 9,
+    "unexpected": 9,
+    "xml_ok": 9
+  },
+  "changes": [
+    {
+      "LawID": "325M50080000015",
+      "Kind": "reregistered",
+      "OldRevision": "325M50080000015_20261102_508M60000008126",
+      "NewRevision": "325M50080000015_20261102_508M60000008126"
+    },
+    {
+      "LawID": "332M50000040015",
+      "Kind": "reregistered",
+      "OldRevision": "332M50000040015_20261203_508M60000040021",
+      "NewRevision": "332M50000040015_20261203_508M60000040021"
+    },
+    {
+      "LawID": "336CO0000000013",
+      "Kind": "reregistered",
+      "OldRevision": "336CO0000000013_20261001_508CO0000000319",
+      "NewRevision": "336CO0000000013_20261001_508CO0000000319"
+    },
+    {
+      "LawID": "343AC1000000089",
+      "Kind": "reregistered",
+      "OldRevision": "343AC1000000089_20261001_507AC0000000063",
+      "NewRevision": "343AC1000000089_20261001_507AC0000000063"
+    },
+    {
+      "LawID": "347M50000002039",
+      "Kind": "reregistered",
+      "OldRevision": "347M50000002039_20260930_508M60001000027",
+      "NewRevision": "347M50000002039_20260930_508M60001000027"
+    },
+    {
+      "LawID": "409M50000002053",
+      "Kind": "switched",
+      "OldRevision": "409M50000002053_20260902_508M60001000024",
+      "NewRevision": "409M50000002053_20261210_508M60001000030"
+    },
+    {
+      "LawID": "413M60000800110",
+      "Kind": "reregistered",
+      "OldRevision": "413M60000800110_20261001_508M60000800082",
+      "NewRevision": "413M60000800110_20261001_508M60000800082"
+    },
+    {
+      "LawID": "422M60000080013",
+      "Kind": "switched",
+      "OldRevision": "422M60000080013_20260401_508M60000080018",
+      "NewRevision": "422M60000080013_20261210_508M60000080033"
+    },
+    {
+      "LawID": "504M60000802008",
+      "Kind": "reregistered",
+      "OldRevision": "504M60000802008_20221228_000000000000000",
+      "NewRevision": "504M60000802008_20221228_000000000000000"
+    }
+  ],
+  "bytes": 10353823,
+  "seconds": 30.952549391
+}
