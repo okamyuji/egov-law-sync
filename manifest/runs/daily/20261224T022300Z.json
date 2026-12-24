@@ -1,0 +1,74 @@
+{
+  "kind": "daily",
+  "started_at": "2026-12-24T02:23:00Z",
+  "date_jst": "2026-12-24",
+  "from": "2026-12-23",
+  "to": "2026-12-23",
+  "applied": true,
+  "total_count": 9593,
+  "counts": {
+    "reregistered": 7,
+    "switched": 1,
+    "text_ok": 8,
+    "unexpected": 8,
+    "xml_ok": 8
+  },
+  "changes": [
+    {
+      "LawID": "329CO0000000068",
+      "Kind": "reregistered",
+      "OldRevision": "329CO0000000068_20251225_506CO0000000374",
+      "NewRevision": "329CO0000000068_20251225_506CO0000000374"
+    },
+    {
+      "LawID": "332M50000040015",
+      "Kind": "switched",
+      "OldRevision": "332M50000040015_20261203_508M60000040021",
+      "NewRevision": "332M50000040015_20261211_508M60000040066"
+    },
+    {
+      "LawID": "358CO0000000013",
+      "Kind": "reregistered",
+      "OldRevision": "358CO0000000013_20260214_507CO0000000417",
+      "NewRevision": "358CO0000000013_20260214_507CO0000000417"
+    },
+    {
+      "LawID": "430M60000048001",
+      "Kind": "reregistered",
+      "OldRevision": "430M60000048001_20190325_431M60000048001",
+      "NewRevision": "430M60000048001_20190325_431M60000048001"
+    },
+    {
+      "LawID": "502M60000048001",
+      "Kind": "reregistered",
+      "OldRevision": "502M60000048001_20241223_506M60000048006",
+      "NewRevision": "502M60000048001_20241223_506M60000048006"
+    },
+    {
+      "LawID": "503M60000028001",
+      "Kind": "reregistered",
+      "OldRevision": "503M60000028001_20210406_000000000000000",
+      "NewRevision": "503M60000028001_20210406_000000000000000"
+    },
+    {
+      "LawID": "503M60000028003",
+      "Kind": "reregistered",
+      "OldRevision": "503M60000028003_20211014_000000000000000",
+      "NewRevision": "503M60000028003_20211014_000000000000000"
+    },
+    {
+      "LawID": "504M60000028001",
+      "Kind": "reregistered",
+      "OldRevision": "504M60000028001_20220616_000000000000000",
+      "NewRevision": "504M60000028001_20220616_000000000000000"
+    }
+  ],
+  "pending_law_ids": [
+    "343AC1000000089"
+  ],
+  "warnings": [
+    "revision_fetch_failed"
+  ],
+  "bytes": 8381680,
+  "seconds": 1012.722373884
+}
